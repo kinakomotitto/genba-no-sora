@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "study": "station_elevation_day_night_air_temperature",
-  "updated_at_utc": "2026-12-01T01:49:11.150852Z",
+  "updated_at_utc": "2026-12-01T08:29:51.753150Z",
   "state": "exploratory_diagnostics_only",
   "automatic_correction_enabled": false,
   "production_forecast_changes": false,
@@ -14,43 +14,43 @@
   "earliest_observation_jst": "2026-11-18",
   "latest_observation_jst": "2026-12-01",
   "distinct_observation_days": 14,
-  "distinct_matched_timestamps": 54,
+  "distinct_matched_timestamps": 55,
   "day_night_definition_jst": "day 06:00-17:59 / night 18:00-05:59 (not local sunrise/sunset)",
   "by_period": {
     "day": {
-      "samples": 4304,
-      "matched_timestamps": 27,
+      "samples": 4463,
+      "matched_timestamps": 28,
       "distinct_days": 14,
-      "warmer_higher_count": 620,
-      "warmer_higher_share": 0.144,
-      "mean_higher_minus_lower_c": -1.69,
+      "warmer_higher_count": 639,
+      "warmer_higher_share": 0.143,
+      "mean_higher_minus_lower_c": -1.68,
       "median_higher_minus_lower_c": -1.5
     },
     "night": {
       "samples": 4305,
       "matched_timestamps": 27,
       "distinct_days": 14,
-      "warmer_higher_count": 747,
-      "warmer_higher_share": 0.174,
-      "mean_higher_minus_lower_c": -1.53,
+      "warmer_higher_count": 766,
+      "warmer_higher_share": 0.178,
+      "mean_higher_minus_lower_c": -1.51,
       "median_higher_minus_lower_c": -1.4
     },
     "night_calm": {
-      "samples": 1995,
+      "samples": 1997,
       "matched_timestamps": 27,
       "distinct_days": 14,
-      "warmer_higher_count": 365,
-      "warmer_higher_share": 0.183,
-      "mean_higher_minus_lower_c": -1.35,
-      "median_higher_minus_lower_c": -1.2
+      "warmer_higher_count": 383,
+      "warmer_higher_share": 0.192,
+      "mean_higher_minus_lower_c": -1.3,
+      "median_higher_minus_lower_c": -1.1
     },
     "night_other_wind": {
-      "samples": 2301,
+      "samples": 2299,
       "matched_timestamps": 27,
       "distinct_days": 14,
-      "warmer_higher_count": 382,
-      "warmer_higher_share": 0.166,
-      "mean_higher_minus_lower_c": -1.69,
+      "warmer_higher_count": 383,
+      "warmer_higher_share": 0.167,
+      "mean_higher_minus_lower_c": -1.68,
       "median_higher_minus_lower_c": -1.6
     }
   },
