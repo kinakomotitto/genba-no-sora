@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetched_at": "2026-12-01T08:29:51.924819Z",
+  "fetched_at": "2026-12-01T14:11:06.264137Z",
   "type": "research_pilot_public_stations_only",
   "not_nationwide_model_coverage": true,
   "models": [
@@ -21,60 +21,63 @@
   ],
   "per_model": {
     "jma_msm": {
-      "state": "partial",
-      "rows": 24,
-      "stations_successful": 8,
-      "failed_batches": 2,
+      "state": "unavailable",
+      "rows": 0,
+      "stations_successful": 0,
+      "failed_batches": 1,
       "failure_types": [
-        "HTTP_400",
-        "incomplete_station_or_target_hours"
+        "HTTP_503"
       ],
       "transient_retries_attempted": 0,
       "transient_retries_recovered": 0
     },
     "ecmwf_ifs": {
-      "state": "ok",
-      "rows": 27,
-      "stations_successful": 9,
-      "failed_batches": 0,
-      "failure_types": [],
+      "state": "unavailable",
+      "rows": 0,
+      "stations_successful": 0,
+      "failed_batches": 1,
+      "failure_types": [
+        "HTTP_503"
+      ],
       "transient_retries_attempted": 0,
       "transient_retries_recovered": 0
     },
     "icon_seamless": {
-      "state": "ok",
-      "rows": 27,
-      "stations_successful": 9,
-      "failed_batches": 0,
-      "failure_types": [],
+      "state": "unavailable",
+      "rows": 0,
+      "stations_successful": 0,
+      "failed_batches": 1,
+      "failure_types": [
+        "HTTP_503"
+      ],
       "transient_retries_attempted": 0,
       "transient_retries_recovered": 0
     }
   },
-  "calls_attempted": 11,
-  "forecast_rows_saved": 78,
+  "calls_attempted": 3,
+  "forecast_rows_saved": 0,
   "max_http_get_requests": 16,
   "request_chunk_size": 9,
   "automatic_correction_enabled": false,
   "data_source": "Open-Meteo (CC BY 4.0); free API only for non-commercial trials",
   "selected_station_target": 9,
-  "adaptive_backoff_used": true,
+  "adaptive_backoff_used": false,
   "selected_station_count": 9,
   "station_ids": [
     "14163",
     "31312",
     "34392",
     "44132",
+    "51106",
     "62078",
     "67437",
     "82182",
-    "91197",
-    "44356"
+    "91197"
   ],
   "daily_site_model_units_estimate": 108,
   "maximum_daily_site_model_units": 600,
   "selection_method": "9 anchor stations + deterministic farthest-point public stations with wind and rain observations",
-  "state": "saved",
-  "consecutive_model_failures": 2,
+  "state": "no_forecasts_available",
+  "consecutive_model_failures": 3,
   "all_three_models_collected": false
 }
