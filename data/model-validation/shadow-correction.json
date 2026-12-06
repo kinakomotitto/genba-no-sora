@@ -32,7 +32,7 @@
     },
     "6": {
       "split": {
-        "independent_days": 23,
+        "independent_days": 24,
         "train_days": 0,
         "holdout_days": 0
       },
@@ -43,7 +43,7 @@
       "rolling_validation": {
         "state": "insufficient_seasonal_evidence",
         "required_independent_days": 570,
-        "independent_days": 23,
+        "independent_days": 24,
         "required_folds": 4,
         "fold_count": 0,
         "seasons_covered": [],
@@ -54,7 +54,7 @@
     },
     "12": {
       "split": {
-        "independent_days": 22,
+        "independent_days": 23,
         "train_days": 0,
         "holdout_days": 0
       },
@@ -65,7 +65,7 @@
       "rolling_validation": {
         "state": "insufficient_seasonal_evidence",
         "required_independent_days": 570,
-        "independent_days": 22,
+        "independent_days": 23,
         "required_folds": 4,
         "fold_count": 0,
         "seasons_covered": [],
@@ -76,7 +76,7 @@
     },
     "24": {
       "split": {
-        "independent_days": 19,
+        "independent_days": 20,
         "train_days": 0,
         "holdout_days": 0
       },
@@ -87,7 +87,7 @@
       "rolling_validation": {
         "state": "insufficient_seasonal_evidence",
         "required_independent_days": 570,
-        "independent_days": 19,
+        "independent_days": 20,
         "required_folds": 4,
         "fold_count": 0,
         "seasons_covered": [],
@@ -103,5 +103,5 @@
     "Even a passing holdout challenger does not prove mountain/forestry-site accuracy.",
     "Rainfall is one-hour total; strong-event cutoffs are research diagnostics, not work thresholds."
   ],
-  "evaluated_at_utc": "2026-12-06T13:03:40.874130Z"
+  "evaluated_at_utc": "2026-12-06T18:56:44.079928Z"
 }

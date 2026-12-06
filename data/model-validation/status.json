@@ -10,9 +10,9 @@
   "min_samples_for_diagnostics": 30,
   "common_three_model_station_hours": {
     "3": 0,
-    "6": 448,
-    "12": 438,
-    "24": 411
+    "6": 422,
+    "12": 412,
+    "24": 385
   },
   "rows": [
     {
@@ -33,46 +33,46 @@
     {
       "model": "jma_msm",
       "lead_h": 6,
-      "station_time_matches": 450,
-      "wind_samples": 450,
-      "rain_samples": 448,
-      "direction_samples": 347,
-      "wind_mae_ms": 1.529,
-      "wind_bias_ms": -0.508,
-      "rain_mae_mm": 0.249,
+      "station_time_matches": 424,
+      "wind_samples": 424,
+      "rain_samples": 422,
+      "direction_samples": 324,
+      "wind_mae_ms": 1.527,
+      "wind_bias_ms": -0.561,
+      "rain_mae_mm": 0.255,
       "rain_missed_events": 7,
-      "rain_observed_events": 47,
-      "direction_mae_deg": 28.81,
+      "rain_observed_events": 44,
+      "direction_mae_deg": 29.31,
       "state": "diagnostics_only"
     },
     {
       "model": "jma_msm",
       "lead_h": 12,
-      "station_time_matches": 440,
-      "wind_samples": 440,
-      "rain_samples": 438,
-      "direction_samples": 346,
-      "wind_mae_ms": 1.563,
-      "wind_bias_ms": -0.332,
-      "rain_mae_mm": 0.165,
-      "rain_missed_events": 8,
-      "rain_observed_events": 36,
-      "direction_mae_deg": 28.06,
+      "station_time_matches": 414,
+      "wind_samples": 414,
+      "rain_samples": 412,
+      "direction_samples": 325,
+      "wind_mae_ms": 1.568,
+      "wind_bias_ms": -0.359,
+      "rain_mae_mm": 0.157,
+      "rain_missed_events": 7,
+      "rain_observed_events": 32,
+      "direction_mae_deg": 28.05,
       "state": "diagnostics_only"
     },
     {
       "model": "jma_msm",
       "lead_h": 24,
-      "station_time_matches": 413,
-      "wind_samples": 413,
-      "rain_samples": 411,
-      "direction_samples": 333,
-      "wind_mae_ms": 1.591,
-      "wind_bias_ms": -0.351,
-      "rain_mae_mm": 0.199,
-      "rain_missed_events": 9,
-      "rain_observed_events": 35,
-      "direction_mae_deg": 31.07,
+      "station_time_matches": 387,
+      "wind_samples": 387,
+      "rain_samples": 385,
+      "direction_samples": 311,
+      "wind_mae_ms": 1.595,
+      "wind_bias_ms": -0.387,
+      "rain_mae_mm": 0.187,
+      "rain_missed_events": 6,
+      "rain_observed_events": 31,
+      "direction_mae_deg": 31.47,
       "state": "diagnostics_only"
     },
     {
@@ -93,46 +93,46 @@
     {
       "model": "ecmwf_ifs",
       "lead_h": 6,
-      "station_time_matches": 476,
-      "wind_samples": 476,
-      "rain_samples": 474,
-      "direction_samples": 387,
-      "wind_mae_ms": 1.481,
-      "wind_bias_ms": 0.199,
-      "rain_mae_mm": 0.221,
+      "station_time_matches": 449,
+      "wind_samples": 449,
+      "rain_samples": 447,
+      "direction_samples": 365,
+      "wind_mae_ms": 1.474,
+      "wind_bias_ms": 0.193,
+      "rain_mae_mm": 0.226,
       "rain_missed_events": 3,
-      "rain_observed_events": 48,
-      "direction_mae_deg": 30.38,
+      "rain_observed_events": 45,
+      "direction_mae_deg": 31.02,
       "state": "diagnostics_only"
     },
     {
       "model": "ecmwf_ifs",
       "lead_h": 12,
-      "station_time_matches": 494,
-      "wind_samples": 494,
-      "rain_samples": 492,
-      "direction_samples": 411,
-      "wind_mae_ms": 1.645,
-      "wind_bias_ms": 0.392,
-      "rain_mae_mm": 0.229,
-      "rain_missed_events": 2,
-      "rain_observed_events": 43,
-      "direction_mae_deg": 27.61,
-      "state": "diagnostics_only"
-    },
-    {
-      "model": "ecmwf_ifs",
-      "lead_h": 24,
       "station_time_matches": 467,
       "wind_samples": 467,
       "rain_samples": 465,
-      "direction_samples": 396,
-      "wind_mae_ms": 1.671,
-      "wind_bias_ms": 0.408,
-      "rain_mae_mm": 0.193,
+      "direction_samples": 387,
+      "wind_mae_ms": 1.646,
+      "wind_bias_ms": 0.396,
+      "rain_mae_mm": 0.228,
+      "rain_missed_events": 2,
+      "rain_observed_events": 39,
+      "direction_mae_deg": 27.72,
+      "state": "diagnostics_only"
+    },
+    {
+      "model": "ecmwf_ifs",
+      "lead_h": 24,
+      "station_time_matches": 440,
+      "wind_samples": 440,
+      "rain_samples": 438,
+      "direction_samples": 374,
+      "wind_mae_ms": 1.669,
+      "wind_bias_ms": 0.426,
+      "rain_mae_mm": 0.187,
       "rain_missed_events": 5,
-      "rain_observed_events": 41,
-      "direction_mae_deg": 30.42,
+      "rain_observed_events": 37,
+      "direction_mae_deg": 30.98,
       "state": "diagnostics_only"
     },
     {
@@ -153,46 +153,46 @@
     {
       "model": "icon_seamless",
       "lead_h": 6,
-      "station_time_matches": 485,
-      "wind_samples": 485,
-      "rain_samples": 483,
-      "direction_samples": 406,
-      "wind_mae_ms": 1.371,
-      "wind_bias_ms": -0.022,
+      "station_time_matches": 458,
+      "wind_samples": 458,
+      "rain_samples": 456,
+      "direction_samples": 381,
+      "wind_mae_ms": 1.366,
+      "wind_bias_ms": -0.079,
       "rain_mae_mm": 0.164,
-      "rain_missed_events": 14,
-      "rain_observed_events": 48,
-      "direction_mae_deg": 28.49,
+      "rain_missed_events": 12,
+      "rain_observed_events": 45,
+      "direction_mae_deg": 28.3,
       "state": "diagnostics_only"
     },
     {
       "model": "icon_seamless",
       "lead_h": 12,
-      "station_time_matches": 512,
-      "wind_samples": 512,
-      "rain_samples": 510,
-      "direction_samples": 439,
-      "wind_mae_ms": 1.467,
-      "wind_bias_ms": 0.06,
-      "rain_mae_mm": 0.144,
-      "rain_missed_events": 15,
-      "rain_observed_events": 44,
-      "direction_mae_deg": 29.25,
+      "station_time_matches": 485,
+      "wind_samples": 485,
+      "rain_samples": 483,
+      "direction_samples": 415,
+      "wind_mae_ms": 1.457,
+      "wind_bias_ms": 0.024,
+      "rain_mae_mm": 0.135,
+      "rain_missed_events": 14,
+      "rain_observed_events": 40,
+      "direction_mae_deg": 28.84,
       "state": "diagnostics_only"
     },
     {
       "model": "icon_seamless",
       "lead_h": 24,
-      "station_time_matches": 485,
-      "wind_samples": 485,
-      "rain_samples": 483,
-      "direction_samples": 414,
-      "wind_mae_ms": 1.529,
-      "wind_bias_ms": 0.046,
-      "rain_mae_mm": 0.144,
-      "rain_missed_events": 12,
-      "rain_observed_events": 42,
-      "direction_mae_deg": 31.88,
+      "station_time_matches": 458,
+      "wind_samples": 458,
+      "rain_samples": 456,
+      "direction_samples": 391,
+      "wind_mae_ms": 1.518,
+      "wind_bias_ms": 0.006,
+      "rain_mae_mm": 0.134,
+      "rain_missed_events": 11,
+      "rain_observed_events": 38,
+      "direction_mae_deg": 31.67,
       "state": "diagnostics_only"
     }
   ],
@@ -206,9 +206,9 @@
     "Quality-unverified observations, non-numeric and missing readings are excluded.",
     "Not an official warning or a substitute for onsite safety procedures."
   ],
-  "updated_at_utc": "2026-12-06T13:03:40.000075Z",
-  "forecast_snapshot_rows": 8733,
-  "observation_rows": 77026,
+  "updated_at_utc": "2026-12-06T18:56:43.475023Z",
+  "forecast_snapshot_rows": 8892,
+  "observation_rows": 73188,
   "observed_station_count": 1286,
   "source_forecast": "Open-Meteo model-specific snapshots, obtained before valid_at",
   "source_observation": "JMA AMeDAS public map data; values with quality flag 0 only",
@@ -216,25 +216,12 @@
   "important_notice": "This report is NOT a locally optimised forecast, forecast correction, or site-level wind measurement.",
   "match_archive_progress": {
     "schema": 1,
-    "matched_rows_current_window": 4222,
-    "complete_three_model_cohorts_current_window": 1297,
-    "pending_finalization_rows": 640,
-    "pending_finalization_complete_cohorts": 208,
+    "matched_rows_current_window": 3982,
+    "complete_three_model_cohorts_current_window": 1219,
+    "pending_finalization_rows": 240,
+    "pending_finalization_complete_cohorts": 78,
     "eligible_unarchived_days": 0,
     "daily": [
-      {
-        "local_day_jst": "2026-11-22",
-        "eligible_from_jst": "2026-11-24",
-        "state": "archived",
-        "matched_rows": 240,
-        "complete_three_model_cohorts": 78,
-        "cohorts_by_lead": {
-          "3": 0,
-          "6": 26,
-          "12": 26,
-          "24": 26
-        }
-      },
       {
         "local_day_jst": "2026-11-23",
         "eligible_from_jst": "2026-11-25",
@@ -394,7 +381,7 @@
       {
         "local_day_jst": "2026-12-05",
         "eligible_from_jst": "2026-12-07",
-        "state": "pending_two_day_lag",
+        "state": "archived",
         "matched_rows": 400,
         "complete_three_model_cohorts": 130,
         "cohorts_by_lead": {
@@ -442,7 +429,7 @@
     "automatic_correction_enabled": false,
     "forecast_correction_release_authorized": false,
     "safety_threshold_wind_ms": null,
-    "records_archived": 5531,
+    "records_archived": 5931,
     "lead_groups": {
       "3": {
         "coverage": {
@@ -539,17 +526,105 @@
       },
       "6": {
         "coverage": {
-          "independent_days": 23,
+          "independent_days": 24,
           "reference_stations": 20,
+          "calendar_months": 2,
+          "seasons": 2,
+          "days_per_season": 0,
+          "days_per_month": 0,
+          "training_days": 24,
+          "holdout_days": 0,
+          "matched_common_hours": 619,
+          "wet_days": 16,
+          "strong_wind_days": 16,
+          "wet_holdout_days": 0,
+          "strong_holdout_days": 0,
+          "history_span_days": 25
+        },
+        "missing_requirements": [
+          {
+            "criterion": "history_span_days",
+            "actual": 25,
+            "required": 540
+          },
+          {
+            "criterion": "independent_days",
+            "actual": 24,
+            "required": 300
+          },
+          {
+            "criterion": "calendar_months",
+            "actual": 2,
+            "required": 12
+          },
+          {
+            "criterion": "seasons",
+            "actual": 2,
+            "required": 4
+          },
+          {
+            "criterion": "days_per_season",
+            "actual": 0,
+            "required": 40
+          },
+          {
+            "criterion": "days_per_month",
+            "actual": 0,
+            "required": 10
+          },
+          {
+            "criterion": "training_days",
+            "actual": 24,
+            "required": 210
+          },
+          {
+            "criterion": "holdout_days",
+            "actual": 0,
+            "required": 90
+          },
+          {
+            "criterion": "matched_common_hours",
+            "actual": 619,
+            "required": 1000
+          },
+          {
+            "criterion": "wet_days",
+            "actual": 16,
+            "required": 45
+          },
+          {
+            "criterion": "strong_wind_days",
+            "actual": 16,
+            "required": 20
+          },
+          {
+            "criterion": "wet_holdout_days",
+            "actual": 0,
+            "required": 10
+          },
+          {
+            "criterion": "strong_holdout_days",
+            "actual": 0,
+            "required": 5
+          }
+        ],
+        "evidence_sufficient_for_candidate_testing": false,
+        "candidate_accepted": false,
+        "automatic_correction_enabled": false
+      },
+      "12": {
+        "coverage": {
+          "independent_days": 23,
+          "reference_stations": 21,
           "calendar_months": 2,
           "seasons": 2,
           "days_per_season": 0,
           "days_per_month": 0,
           "training_days": 23,
           "holdout_days": 0,
-          "matched_common_hours": 567,
-          "wet_days": 15,
-          "strong_wind_days": 15,
+          "matched_common_hours": 583,
+          "wet_days": 14,
+          "strong_wind_days": 14,
           "wet_holdout_days": 0,
           "strong_holdout_days": 0,
           "history_span_days": 24
@@ -597,105 +672,17 @@
           },
           {
             "criterion": "matched_common_hours",
-            "actual": 567,
+            "actual": 583,
             "required": 1000
           },
           {
             "criterion": "wet_days",
-            "actual": 15,
+            "actual": 14,
             "required": 45
           },
           {
             "criterion": "strong_wind_days",
-            "actual": 15,
-            "required": 20
-          },
-          {
-            "criterion": "wet_holdout_days",
-            "actual": 0,
-            "required": 10
-          },
-          {
-            "criterion": "strong_holdout_days",
-            "actual": 0,
-            "required": 5
-          }
-        ],
-        "evidence_sufficient_for_candidate_testing": false,
-        "candidate_accepted": false,
-        "automatic_correction_enabled": false
-      },
-      "12": {
-        "coverage": {
-          "independent_days": 22,
-          "reference_stations": 21,
-          "calendar_months": 2,
-          "seasons": 2,
-          "days_per_season": 0,
-          "days_per_month": 0,
-          "training_days": 22,
-          "holdout_days": 0,
-          "matched_common_hours": 531,
-          "wet_days": 13,
-          "strong_wind_days": 13,
-          "wet_holdout_days": 0,
-          "strong_holdout_days": 0,
-          "history_span_days": 23
-        },
-        "missing_requirements": [
-          {
-            "criterion": "history_span_days",
-            "actual": 23,
-            "required": 540
-          },
-          {
-            "criterion": "independent_days",
-            "actual": 22,
-            "required": 300
-          },
-          {
-            "criterion": "calendar_months",
-            "actual": 2,
-            "required": 12
-          },
-          {
-            "criterion": "seasons",
-            "actual": 2,
-            "required": 4
-          },
-          {
-            "criterion": "days_per_season",
-            "actual": 0,
-            "required": 40
-          },
-          {
-            "criterion": "days_per_month",
-            "actual": 0,
-            "required": 10
-          },
-          {
-            "criterion": "training_days",
-            "actual": 22,
-            "required": 210
-          },
-          {
-            "criterion": "holdout_days",
-            "actual": 0,
-            "required": 90
-          },
-          {
-            "criterion": "matched_common_hours",
-            "actual": 531,
-            "required": 1000
-          },
-          {
-            "criterion": "wet_days",
-            "actual": 13,
-            "required": 45
-          },
-          {
-            "criterion": "strong_wind_days",
-            "actual": 13,
+            "actual": 14,
             "required": 20
           },
           {
@@ -715,30 +702,30 @@
       },
       "24": {
         "coverage": {
-          "independent_days": 19,
+          "independent_days": 20,
           "reference_stations": 20,
           "calendar_months": 2,
           "seasons": 2,
           "days_per_season": 0,
           "days_per_month": 0,
-          "training_days": 19,
+          "training_days": 20,
           "holdout_days": 0,
-          "matched_common_hours": 498,
+          "matched_common_hours": 524,
           "wet_days": 15,
           "strong_wind_days": 15,
           "wet_holdout_days": 0,
           "strong_holdout_days": 0,
-          "history_span_days": 23
+          "history_span_days": 24
         },
         "missing_requirements": [
           {
             "criterion": "history_span_days",
-            "actual": 23,
+            "actual": 24,
             "required": 540
           },
           {
             "criterion": "independent_days",
-            "actual": 19,
+            "actual": 20,
             "required": 300
           },
           {
@@ -763,7 +750,7 @@
           },
           {
             "criterion": "training_days",
-            "actual": 19,
+            "actual": 20,
             "required": 210
           },
           {
@@ -773,7 +760,7 @@
           },
           {
             "criterion": "matched_common_hours",
-            "actual": 498,
+            "actual": 524,
             "required": 1000
           },
           {
@@ -882,11 +869,11 @@
         "6": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 567,
-            "independent_calendar_days": 23,
-            "wet_event_days": 15,
-            "strong_wind_event_days": 15,
-            "heavy_precip_event_days": 2,
+            "matched_station_hours": 619,
+            "independent_calendar_days": 24,
+            "wet_event_days": 16,
+            "strong_wind_event_days": 16,
+            "heavy_precip_event_days": 3,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -900,11 +887,11 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 567,
-            "independent_calendar_days": 23,
-            "wet_event_days": 15,
-            "strong_wind_event_days": 15,
-            "heavy_precip_event_days": 2,
+            "matched_station_hours": 619,
+            "independent_calendar_days": 24,
+            "wet_event_days": 16,
+            "strong_wind_event_days": 16,
+            "heavy_precip_event_days": 3,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -918,11 +905,11 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 567,
-            "independent_calendar_days": 23,
-            "wet_event_days": 15,
-            "strong_wind_event_days": 15,
-            "heavy_precip_event_days": 2,
+            "matched_station_hours": 619,
+            "independent_calendar_days": 24,
+            "wet_event_days": 16,
+            "strong_wind_event_days": 16,
+            "heavy_precip_event_days": 3,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -938,10 +925,10 @@
         "12": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 531,
-            "independent_calendar_days": 22,
-            "wet_event_days": 13,
-            "strong_wind_event_days": 13,
+            "matched_station_hours": 583,
+            "independent_calendar_days": 23,
+            "wet_event_days": 14,
+            "strong_wind_event_days": 14,
             "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -956,10 +943,10 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 531,
-            "independent_calendar_days": 22,
-            "wet_event_days": 13,
-            "strong_wind_event_days": 13,
+            "matched_station_hours": 583,
+            "independent_calendar_days": 23,
+            "wet_event_days": 14,
+            "strong_wind_event_days": 14,
             "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -974,10 +961,10 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 531,
-            "independent_calendar_days": 22,
-            "wet_event_days": 13,
-            "strong_wind_event_days": 13,
+            "matched_station_hours": 583,
+            "independent_calendar_days": 23,
+            "wet_event_days": 14,
+            "strong_wind_event_days": 14,
             "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -994,8 +981,8 @@
         "24": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 498,
-            "independent_calendar_days": 19,
+            "matched_station_hours": 524,
+            "independent_calendar_days": 20,
             "wet_event_days": 15,
             "strong_wind_event_days": 15,
             "heavy_precip_event_days": 1,
@@ -1012,8 +999,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 498,
-            "independent_calendar_days": 19,
+            "matched_station_hours": 524,
+            "independent_calendar_days": 20,
             "wet_event_days": 15,
             "strong_wind_event_days": 15,
             "heavy_precip_event_days": 1,
@@ -1030,8 +1017,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 498,
-            "independent_calendar_days": 19,
+            "matched_station_hours": 524,
+            "independent_calendar_days": 20,
             "wet_event_days": 15,
             "strong_wind_event_days": 15,
             "heavy_precip_event_days": 1,
@@ -1052,11 +1039,11 @@
         "冬": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 126,
-            "independent_calendar_days": 4,
-            "wet_event_days": 3,
-            "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "matched_station_hours": 178,
+            "independent_calendar_days": 5,
+            "wet_event_days": 4,
+            "strong_wind_event_days": 5,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1070,11 +1057,11 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 126,
-            "independent_calendar_days": 4,
-            "wet_event_days": 3,
-            "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "matched_station_hours": 178,
+            "independent_calendar_days": 5,
+            "wet_event_days": 4,
+            "strong_wind_event_days": 5,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1088,11 +1075,11 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 126,
-            "independent_calendar_days": 4,
-            "wet_event_days": 3,
-            "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "matched_station_hours": 178,
+            "independent_calendar_days": 5,
+            "wet_event_days": 4,
+            "strong_wind_event_days": 5,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1222,11 +1209,11 @@
         "12": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 126,
-            "independent_calendar_days": 4,
-            "wet_event_days": 3,
-            "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "matched_station_hours": 178,
+            "independent_calendar_days": 5,
+            "wet_event_days": 4,
+            "strong_wind_event_days": 5,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1240,11 +1227,11 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 126,
-            "independent_calendar_days": 4,
-            "wet_event_days": 3,
-            "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "matched_station_hours": 178,
+            "independent_calendar_days": 5,
+            "wet_event_days": 4,
+            "strong_wind_event_days": 5,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1258,11 +1245,11 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 126,
-            "independent_calendar_days": 4,
-            "wet_event_days": 3,
-            "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "matched_station_hours": 178,
+            "independent_calendar_days": 5,
+            "wet_event_days": 4,
+            "strong_wind_event_days": 5,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1280,8 +1267,8 @@
         "中国": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 3,
             "strong_wind_event_days": 1,
             "heavy_precip_event_days": 0,
@@ -1298,8 +1285,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 3,
             "strong_wind_event_days": 1,
             "heavy_precip_event_days": 0,
@@ -1316,8 +1303,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 3,
             "strong_wind_event_days": 1,
             "heavy_precip_event_days": 0,
@@ -1336,8 +1323,8 @@
         "中部": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 44,
-            "independent_calendar_days": 22,
+            "matched_station_hours": 48,
+            "independent_calendar_days": 23,
             "wet_event_days": 4,
             "strong_wind_event_days": 1,
             "heavy_precip_event_days": 0,
@@ -1354,8 +1341,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 44,
-            "independent_calendar_days": 22,
+            "matched_station_hours": 48,
+            "independent_calendar_days": 23,
             "wet_event_days": 4,
             "strong_wind_event_days": 1,
             "heavy_precip_event_days": 0,
@@ -1372,8 +1359,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 44,
-            "independent_calendar_days": 22,
+            "matched_station_hours": 48,
+            "independent_calendar_days": 23,
             "wet_event_days": 4,
             "strong_wind_event_days": 1,
             "heavy_precip_event_days": 0,
@@ -1392,8 +1379,8 @@
         "九州": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 5,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1410,8 +1397,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 5,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1428,8 +1415,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 5,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1448,9 +1435,9 @@
         "北海道": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 47,
-            "independent_calendar_days": 23,
-            "wet_event_days": 6,
+            "matched_station_hours": 51,
+            "independent_calendar_days": 24,
+            "wet_event_days": 7,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
             "status": "insufficient_independent_days",
@@ -1466,9 +1453,9 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 47,
-            "independent_calendar_days": 23,
-            "wet_event_days": 6,
+            "matched_station_hours": 51,
+            "independent_calendar_days": 24,
+            "wet_event_days": 7,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
             "status": "insufficient_independent_days",
@@ -1484,9 +1471,9 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 47,
-            "independent_calendar_days": 23,
-            "wet_event_days": 6,
+            "matched_station_hours": 51,
+            "independent_calendar_days": 24,
+            "wet_event_days": 7,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
             "status": "insufficient_independent_days",
@@ -1504,11 +1491,11 @@
         "名古屋近傍": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 17,
-            "independent_calendar_days": 16,
-            "wet_event_days": 6,
+            "matched_station_hours": 19,
+            "independent_calendar_days": 17,
+            "wet_event_days": 7,
             "strong_wind_event_days": 1,
-            "heavy_precip_event_days": 0,
+            "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1522,11 +1509,11 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 17,
-            "independent_calendar_days": 16,
-            "wet_event_days": 6,
+            "matched_station_hours": 19,
+            "independent_calendar_days": 17,
+            "wet_event_days": 7,
             "strong_wind_event_days": 1,
-            "heavy_precip_event_days": 0,
+            "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1540,11 +1527,11 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 17,
-            "independent_calendar_days": 16,
-            "wet_event_days": 6,
+            "matched_station_hours": 19,
+            "independent_calendar_days": 17,
+            "wet_event_days": 7,
             "strong_wind_event_days": 1,
-            "heavy_precip_event_days": 0,
+            "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -1616,8 +1603,8 @@
         "札幌近傍": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 34,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 38,
+            "independent_calendar_days": 17,
             "wet_event_days": 2,
             "strong_wind_event_days": 11,
             "heavy_precip_event_days": 0,
@@ -1634,8 +1621,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 34,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 38,
+            "independent_calendar_days": 17,
             "wet_event_days": 2,
             "strong_wind_event_days": 11,
             "heavy_precip_event_days": 0,
@@ -1652,8 +1639,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 34,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 38,
+            "independent_calendar_days": 17,
             "wet_event_days": 2,
             "strong_wind_event_days": 11,
             "heavy_precip_event_days": 0,
@@ -1672,10 +1659,10 @@
         "東京近傍": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 33,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 37,
+            "independent_calendar_days": 17,
             "wet_event_days": 3,
-            "strong_wind_event_days": 4,
+            "strong_wind_event_days": 5,
             "heavy_precip_event_days": 0,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -1690,10 +1677,10 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 33,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 37,
+            "independent_calendar_days": 17,
             "wet_event_days": 3,
-            "strong_wind_event_days": 4,
+            "strong_wind_event_days": 5,
             "heavy_precip_event_days": 0,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -1708,10 +1695,10 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 33,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 37,
+            "independent_calendar_days": 17,
             "wet_event_days": 3,
-            "strong_wind_event_days": 4,
+            "strong_wind_event_days": 5,
             "heavy_precip_event_days": 0,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -1728,8 +1715,8 @@
         "東北": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 98,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 106,
+            "independent_calendar_days": 24,
             "wet_event_days": 13,
             "strong_wind_event_days": 5,
             "heavy_precip_event_days": 1,
@@ -1746,8 +1733,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 98,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 106,
+            "independent_calendar_days": 24,
             "wet_event_days": 13,
             "strong_wind_event_days": 5,
             "heavy_precip_event_days": 1,
@@ -1764,8 +1751,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 98,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 106,
+            "independent_calendar_days": 24,
             "wet_event_days": 13,
             "strong_wind_event_days": 5,
             "heavy_precip_event_days": 1,
@@ -1784,8 +1771,8 @@
         "沖縄": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 3,
             "strong_wind_event_days": 2,
             "heavy_precip_event_days": 0,
@@ -1802,8 +1789,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 3,
             "strong_wind_event_days": 2,
             "heavy_precip_event_days": 0,
@@ -1820,8 +1807,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 49,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 53,
+            "independent_calendar_days": 24,
             "wet_event_days": 3,
             "strong_wind_event_days": 2,
             "heavy_precip_event_days": 0,
@@ -1840,8 +1827,8 @@
         "福岡近傍": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 18,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 20,
+            "independent_calendar_days": 17,
             "wet_event_days": 1,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1858,8 +1845,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 18,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 20,
+            "independent_calendar_days": 17,
             "wet_event_days": 1,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1876,8 +1863,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 18,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 20,
+            "independent_calendar_days": 17,
             "wet_event_days": 1,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1896,8 +1883,8 @@
         "近畿": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 46,
-            "independent_calendar_days": 21,
+            "matched_station_hours": 50,
+            "independent_calendar_days": 22,
             "wet_event_days": 3,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1914,8 +1901,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 46,
-            "independent_calendar_days": 21,
+            "matched_station_hours": 50,
+            "independent_calendar_days": 22,
             "wet_event_days": 3,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1932,8 +1919,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 46,
-            "independent_calendar_days": 21,
+            "matched_station_hours": 50,
+            "independent_calendar_days": 22,
             "wet_event_days": 3,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 0,
@@ -1952,8 +1939,8 @@
         "那覇近傍": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 34,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 38,
+            "independent_calendar_days": 17,
             "wet_event_days": 1,
             "strong_wind_event_days": 9,
             "heavy_precip_event_days": 0,
@@ -1970,8 +1957,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 34,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 38,
+            "independent_calendar_days": 17,
             "wet_event_days": 1,
             "strong_wind_event_days": 9,
             "heavy_precip_event_days": 0,
@@ -1988,8 +1975,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 34,
-            "independent_calendar_days": 16,
+            "matched_station_hours": 38,
+            "independent_calendar_days": 17,
             "wet_event_days": 1,
             "strong_wind_event_days": 9,
             "heavy_precip_event_days": 0,
@@ -2008,8 +1995,8 @@
         "関東": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 48,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 52,
+            "independent_calendar_days": 24,
             "wet_event_days": 2,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 1,
@@ -2026,8 +2013,8 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 48,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 52,
+            "independent_calendar_days": 24,
             "wet_event_days": 2,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 1,
@@ -2044,8 +2031,8 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 48,
-            "independent_calendar_days": 23,
+            "matched_station_hours": 52,
+            "independent_calendar_days": 24,
             "wet_event_days": 2,
             "strong_wind_event_days": 0,
             "heavy_precip_event_days": 1,
@@ -2066,11 +2053,11 @@
         "夜": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 131,
-            "independent_calendar_days": 13,
-            "wet_event_days": 6,
+            "matched_station_hours": 157,
+            "independent_calendar_days": 14,
+            "wet_event_days": 7,
             "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -2084,11 +2071,11 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 131,
-            "independent_calendar_days": 13,
-            "wet_event_days": 6,
+            "matched_station_hours": 157,
+            "independent_calendar_days": 14,
+            "wet_event_days": 7,
             "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -2102,11 +2089,11 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 131,
-            "independent_calendar_days": 13,
-            "wet_event_days": 6,
+            "matched_station_hours": 157,
+            "independent_calendar_days": 14,
+            "wet_event_days": 7,
             "strong_wind_event_days": 4,
-            "heavy_precip_event_days": 1,
+            "heavy_precip_event_days": 2,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
             "wind_rmse_ms": null,
@@ -2122,10 +2109,10 @@
         "昼": [
           {
             "model": "jma_msm",
-            "matched_station_hours": 436,
-            "independent_calendar_days": 22,
+            "matched_station_hours": 462,
+            "independent_calendar_days": 23,
             "wet_event_days": 14,
-            "strong_wind_event_days": 15,
+            "strong_wind_event_days": 16,
             "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -2140,10 +2127,10 @@
           },
           {
             "model": "ecmwf_ifs",
-            "matched_station_hours": 436,
-            "independent_calendar_days": 22,
+            "matched_station_hours": 462,
+            "independent_calendar_days": 23,
             "wet_event_days": 14,
-            "strong_wind_event_days": 15,
+            "strong_wind_event_days": 16,
             "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -2158,10 +2145,10 @@
           },
           {
             "model": "icon_seamless",
-            "matched_station_hours": 436,
-            "independent_calendar_days": 22,
+            "matched_station_hours": 462,
+            "independent_calendar_days": 23,
             "wet_event_days": 14,
-            "strong_wind_event_days": 15,
+            "strong_wind_event_days": 16,
             "heavy_precip_event_days": 1,
             "status": "insufficient_independent_days",
             "wind_mae_ms": null,
@@ -2186,5 +2173,5 @@
     ]
   },
   "shadow_trial_state": "collecting_data",
-  "new_long_horizon_matches": 0
+  "new_long_horizon_matches": 400
 }
