@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "study": "station_elevation_day_night_air_temperature",
-  "updated_at_utc": "2026-12-05T18:57:42.518788Z",
+  "updated_at_utc": "2026-12-06T01:15:09.676779Z",
   "state": "exploratory_diagnostics_only",
   "automatic_correction_enabled": false,
   "production_forecast_changes": false,
@@ -14,16 +14,16 @@
   "earliest_observation_jst": "2026-11-23",
   "latest_observation_jst": "2026-12-06",
   "distinct_observation_days": 14,
-  "distinct_matched_timestamps": 53,
+  "distinct_matched_timestamps": 54,
   "day_night_definition_jst": "day 06:00-17:59 / night 18:00-05:59 (not local sunrise/sunset)",
   "by_period": {
     "day": {
-      "samples": 4141,
-      "matched_timestamps": 26,
-      "distinct_days": 13,
-      "warmer_higher_count": 760,
-      "warmer_higher_share": 0.184,
-      "mean_higher_minus_lower_c": -1.51,
+      "samples": 4301,
+      "matched_timestamps": 27,
+      "distinct_days": 14,
+      "warmer_higher_count": 802,
+      "warmer_higher_share": 0.186,
+      "mean_higher_minus_lower_c": -1.48,
       "median_higher_minus_lower_c": -1.4
     },
     "night": {
