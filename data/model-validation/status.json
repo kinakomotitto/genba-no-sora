@@ -10,7 +10,7 @@
   "min_samples_for_diagnostics": 30,
   "common_three_model_station_hours": {
     "3": 0,
-    "6": 431,
+    "6": 448,
     "12": 429,
     "24": 402
   },
@@ -33,16 +33,16 @@
     {
       "model": "jma_msm",
       "lead_h": 6,
-      "station_time_matches": 433,
-      "wind_samples": 433,
-      "rain_samples": 431,
-      "direction_samples": 330,
-      "wind_mae_ms": 1.524,
-      "wind_bias_ms": -0.588,
-      "rain_mae_mm": 0.256,
+      "station_time_matches": 450,
+      "wind_samples": 450,
+      "rain_samples": 448,
+      "direction_samples": 345,
+      "wind_mae_ms": 1.527,
+      "wind_bias_ms": -0.572,
+      "rain_mae_mm": 0.257,
       "rain_missed_events": 8,
-      "rain_observed_events": 46,
-      "direction_mae_deg": 28.86,
+      "rain_observed_events": 47,
+      "direction_mae_deg": 28.47,
       "state": "diagnostics_only"
     },
     {
@@ -93,16 +93,16 @@
     {
       "model": "ecmwf_ifs",
       "lead_h": 6,
-      "station_time_matches": 449,
-      "wind_samples": 449,
-      "rain_samples": 447,
-      "direction_samples": 364,
-      "wind_mae_ms": 1.48,
-      "wind_bias_ms": 0.224,
-      "rain_mae_mm": 0.236,
+      "station_time_matches": 467,
+      "wind_samples": 467,
+      "rain_samples": 465,
+      "direction_samples": 380,
+      "wind_mae_ms": 1.484,
+      "wind_bias_ms": 0.232,
+      "rain_mae_mm": 0.231,
       "rain_missed_events": 4,
-      "rain_observed_events": 47,
-      "direction_mae_deg": 30.94,
+      "rain_observed_events": 48,
+      "direction_mae_deg": 30.8,
       "state": "diagnostics_only"
     },
     {
@@ -153,16 +153,16 @@
     {
       "model": "icon_seamless",
       "lead_h": 6,
-      "station_time_matches": 458,
-      "wind_samples": 458,
-      "rain_samples": 456,
-      "direction_samples": 379,
-      "wind_mae_ms": 1.367,
-      "wind_bias_ms": -0.085,
-      "rain_mae_mm": 0.175,
+      "station_time_matches": 476,
+      "wind_samples": 476,
+      "rain_samples": 474,
+      "direction_samples": 396,
+      "wind_mae_ms": 1.38,
+      "wind_bias_ms": -0.091,
+      "rain_mae_mm": 0.176,
       "rain_missed_events": 13,
-      "rain_observed_events": 47,
-      "direction_mae_deg": 28.17,
+      "rain_observed_events": 48,
+      "direction_mae_deg": 28.03,
       "state": "diagnostics_only"
     },
     {
@@ -206,9 +206,9 @@
     "Quality-unverified observations, non-numeric and missing readings are excluded.",
     "Not an official warning or a substitute for onsite safety procedures."
   ],
-  "updated_at_utc": "2026-12-08T01:21:20.882981Z",
-  "forecast_snapshot_rows": 8592,
-  "observation_rows": 73201,
+  "updated_at_utc": "2026-12-08T07:25:11.952011Z",
+  "forecast_snapshot_rows": 8670,
+  "observation_rows": 74484,
   "observed_station_count": 1286,
   "source_forecast": "Open-Meteo model-specific snapshots, obtained before valid_at",
   "source_observation": "JMA AMeDAS public map data; values with quality flag 0 only",
@@ -216,10 +216,10 @@
   "important_notice": "This report is NOT a locally optimised forecast, forecast correction, or site-level wind measurement.",
   "match_archive_progress": {
     "schema": 1,
-    "matched_rows_current_window": 4075,
-    "complete_three_model_cohorts_current_window": 1262,
-    "pending_finalization_rows": 342,
-    "pending_finalization_complete_cohorts": 112,
+    "matched_rows_current_window": 4128,
+    "complete_three_model_cohorts_current_window": 1279,
+    "pending_finalization_rows": 395,
+    "pending_finalization_complete_cohorts": 129,
     "eligible_unarchived_days": 0,
     "daily": [
       {
@@ -408,11 +408,11 @@
         "local_day_jst": "2026-12-08",
         "eligible_from_jst": "2026-12-10",
         "state": "pending_two_day_lag",
-        "matched_rows": 48,
-        "complete_three_model_cohorts": 16,
+        "matched_rows": 101,
+        "complete_three_model_cohorts": 33,
         "cohorts_by_lead": {
           "3": 0,
-          "6": 0,
+          "6": 17,
           "12": 8,
           "24": 8
         }
@@ -2186,5 +2186,5 @@
     ]
   },
   "shadow_trial_state": "collecting_data",
-  "new_long_horizon_matches": 240
+  "new_long_horizon_matches": 0
 }
