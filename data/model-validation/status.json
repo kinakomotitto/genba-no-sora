@@ -10,7 +10,7 @@
   "min_samples_for_diagnostics": 30,
   "common_three_model_station_hours": {
     "3": 0,
-    "6": 128,
+    "6": 145,
     "12": 102,
     "24": 95
   },
@@ -33,16 +33,16 @@
     {
       "model": "jma_msm",
       "lead_h": 6,
-      "station_time_matches": 129,
-      "wind_samples": 129,
-      "rain_samples": 128,
-      "direction_samples": 103,
-      "wind_mae_ms": 1.405,
-      "wind_bias_ms": -0.574,
-      "rain_mae_mm": 0.391,
-      "rain_missed_events": 5,
-      "rain_observed_events": 21,
-      "direction_mae_deg": 26.45,
+      "station_time_matches": 146,
+      "wind_samples": 146,
+      "rain_samples": 145,
+      "direction_samples": 119,
+      "wind_mae_ms": 1.419,
+      "wind_bias_ms": -0.535,
+      "rain_mae_mm": 0.38,
+      "rain_missed_events": 7,
+      "rain_observed_events": 28,
+      "direction_mae_deg": 26.28,
       "state": "diagnostics_only"
     },
     {
@@ -93,16 +93,16 @@
     {
       "model": "ecmwf_ifs",
       "lead_h": 6,
-      "station_time_matches": 135,
-      "wind_samples": 135,
-      "rain_samples": 134,
-      "direction_samples": 115,
-      "wind_mae_ms": 1.342,
-      "wind_bias_ms": 0.114,
-      "rain_mae_mm": 0.254,
-      "rain_missed_events": 3,
-      "rain_observed_events": 21,
-      "direction_mae_deg": 31.03,
+      "station_time_matches": 153,
+      "wind_samples": 153,
+      "rain_samples": 152,
+      "direction_samples": 133,
+      "wind_mae_ms": 1.507,
+      "wind_bias_ms": 0.207,
+      "rain_mae_mm": 0.268,
+      "rain_missed_events": 4,
+      "rain_observed_events": 28,
+      "direction_mae_deg": 30.71,
       "state": "diagnostics_only"
     },
     {
@@ -153,16 +153,16 @@
     {
       "model": "icon_seamless",
       "lead_h": 6,
-      "station_time_matches": 135,
-      "wind_samples": 135,
-      "rain_samples": 134,
-      "direction_samples": 113,
-      "wind_mae_ms": 1.254,
-      "wind_bias_ms": -0.363,
-      "rain_mae_mm": 0.295,
-      "rain_missed_events": 6,
-      "rain_observed_events": 21,
-      "direction_mae_deg": 31.34,
+      "station_time_matches": 153,
+      "wind_samples": 153,
+      "rain_samples": 152,
+      "direction_samples": 130,
+      "wind_mae_ms": 1.322,
+      "wind_bias_ms": -0.353,
+      "rain_mae_mm": 0.293,
+      "rain_missed_events": 7,
+      "rain_observed_events": 28,
+      "direction_mae_deg": 31.65,
       "state": "diagnostics_only"
     },
     {
@@ -206,9 +206,9 @@
     "Quality-unverified observations, non-numeric and missing readings are excluded.",
     "Not an official warning or a substitute for onsite safety procedures."
   ],
-  "updated_at_utc": "2026-12-20T04:50:53.977149Z",
-  "forecast_snapshot_rows": 6315,
-  "observation_rows": 44980,
+  "updated_at_utc": "2026-12-20T12:01:40.831439Z",
+  "forecast_snapshot_rows": 6396,
+  "observation_rows": 46266,
   "observed_station_count": 1286,
   "source_forecast": "Open-Meteo model-specific snapshots, obtained before valid_at",
   "source_observation": "JMA AMeDAS public map data; values with quality flag 0 only",
@@ -216,10 +216,10 @@
   "important_notice": "This report is NOT a locally optimised forecast, forecast correction, or site-level wind measurement.",
   "match_archive_progress": {
     "schema": 1,
-    "matched_rows_current_window": 1008,
-    "complete_three_model_cohorts_current_window": 325,
-    "pending_finalization_rows": 80,
-    "pending_finalization_complete_cohorts": 26,
+    "matched_rows_current_window": 1061,
+    "complete_three_model_cohorts_current_window": 342,
+    "pending_finalization_rows": 133,
+    "pending_finalization_complete_cohorts": 43,
     "eligible_unarchived_days": 0,
     "daily": [
       {
@@ -296,6 +296,19 @@
         "cohorts_by_lead": {
           "3": 0,
           "6": 26,
+          "12": 0,
+          "24": 0
+        }
+      },
+      {
+        "local_day_jst": "2026-12-20",
+        "eligible_from_jst": "2026-12-22",
+        "state": "pending_two_day_lag",
+        "matched_rows": 53,
+        "complete_three_model_cohorts": 17,
+        "cohorts_by_lead": {
+          "3": 0,
+          "6": 17,
           "12": 0,
           "24": 0
         }
