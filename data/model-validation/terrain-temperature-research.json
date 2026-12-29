@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "study": "station_elevation_day_night_air_temperature",
-  "updated_at_utc": "2026-12-29T01:47:56.825981Z",
+  "updated_at_utc": "2026-12-29T14:55:06.448366Z",
   "state": "exploratory_diagnostics_only",
   "automatic_correction_enabled": false,
   "production_forecast_changes": false,
@@ -14,7 +14,7 @@
   "earliest_observation_jst": "2026-12-16",
   "latest_observation_jst": "2026-12-29",
   "distinct_observation_days": 14,
-  "distinct_matched_timestamps": 40,
+  "distinct_matched_timestamps": 41,
   "day_night_definition_jst": "day 06:00-17:59 / night 18:00-05:59 (not local sunrise/sunset)",
   "by_period": {
     "day": {
@@ -27,30 +27,30 @@
       "median_higher_minus_lower_c": -1.4
     },
     "night": {
-      "samples": 2400,
-      "matched_timestamps": 15,
+      "samples": 2560,
+      "matched_timestamps": 16,
       "distinct_days": 12,
-      "warmer_higher_count": 306,
-      "warmer_higher_share": 0.128,
-      "mean_higher_minus_lower_c": -1.58,
+      "warmer_higher_count": 325,
+      "warmer_higher_share": 0.127,
+      "mean_higher_minus_lower_c": -1.59,
       "median_higher_minus_lower_c": -1.5
     },
     "night_calm": {
-      "samples": 1297,
-      "matched_timestamps": 15,
+      "samples": 1369,
+      "matched_timestamps": 16,
       "distinct_days": 12,
-      "warmer_higher_count": 165,
+      "warmer_higher_count": 174,
       "warmer_higher_share": 0.127,
-      "mean_higher_minus_lower_c": -1.44,
+      "mean_higher_minus_lower_c": -1.43,
       "median_higher_minus_lower_c": -1.3
     },
     "night_other_wind": {
-      "samples": 1095,
-      "matched_timestamps": 15,
+      "samples": 1182,
+      "matched_timestamps": 16,
       "distinct_days": 12,
-      "warmer_higher_count": 138,
-      "warmer_higher_share": 0.126,
-      "mean_higher_minus_lower_c": -1.75,
+      "warmer_higher_count": 148,
+      "warmer_higher_share": 0.125,
+      "mean_higher_minus_lower_c": -1.78,
       "median_higher_minus_lower_c": -1.7
     }
   },
