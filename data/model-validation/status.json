@@ -206,9 +206,9 @@
     "Quality-unverified observations, non-numeric and missing readings are excluded.",
     "Not an official warning or a substitute for onsite safety procedures."
   ],
-  "updated_at_utc": "2026-12-30T23:32:21.552977Z",
-  "forecast_snapshot_rows": 5121,
-  "observation_rows": 56543,
+  "updated_at_utc": "2026-12-31T06:07:03.201032Z",
+  "forecast_snapshot_rows": 5040,
+  "observation_rows": 57827,
   "observed_station_count": 1286,
   "source_forecast": "Open-Meteo model-specific snapshots, obtained before valid_at",
   "source_observation": "JMA AMeDAS public map data; values with quality flag 0 only",
@@ -2332,5 +2332,5 @@
     ]
   },
   "shadow_trial_state": "collecting_data",
-  "new_long_horizon_matches": 27
+  "new_long_horizon_matches": 0
 }
